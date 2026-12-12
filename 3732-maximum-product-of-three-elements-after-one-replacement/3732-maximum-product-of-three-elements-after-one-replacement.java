@@ -16,9 +16,6 @@ class Solution {
                 max2 = x;
             }
         }
-        long pref = max1*max2;
-        long result = pref*100000;
-        result = Math.max(result, pref*(-100000));
-        return result;
+        return max1*max2*100000;
     }
 }
